@@ -1,12 +1,12 @@
 name: hola mundo
 
 on:
-  workflow_dispatch:
+  # workflow_dispatch:
   # schedule:
   #   - cron: "*/5 * * * *" #se ejecuta cad 5 minutos  
-  # push:
-  #   branches:
-  #     - main
+  push:
+    branches:
+      - main
 
 jobs:
   saludar:
