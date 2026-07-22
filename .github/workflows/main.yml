@@ -14,5 +14,12 @@ jobs:
     steps:
       - name: muestra mensaje hola mundo
         run: echo "hola mundo"
-      
+
+      - name: checkout
+        uses: actions/checkout@v2.8.0
+
+      - name: listar archivos del repositorio
+        run: | 
+          echo "el repositorio ${{ github.repository }} contiene los sgtes archivos:"
+          tree
   
